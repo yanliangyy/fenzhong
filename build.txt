@@ -1,0 +1,14 @@
+python3 -m venv venv
+# 创建虚拟环境（在当前目录）
+python3 -m venv venv
+
+# 激活虚拟环境
+source venv/bin/activate
+
+#退出虚拟环境
+deactivate
+
+
+# 然后升级 pip 或安装包
+pip install --upgrade pip
+pip install yfinance pandas numpy matplotlib talib-binary
